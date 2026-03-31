@@ -1,0 +1,12 @@
+{
+  "name": "lfu-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "npx tsx index.ts"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "playwright-core": "^1.52.0"
+  }
+}
